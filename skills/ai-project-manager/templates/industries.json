@@ -1,0 +1,1972 @@
+{
+ "general": {
+  "name": {
+   "en": "General project",
+   "id": "Proyek umum"
+  },
+  "methodology": "Hybrid",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "LEAD": {
+    "en": "Team Lead",
+    "id": "Ketua Tim"
+   },
+   "QA": {
+    "en": "Reviewer",
+    "id": "Peninjau"
+   }
+  },
+  "phases": [
+   {
+    "en": "Initiation",
+    "id": "Inisiasi",
+    "tasks": [
+     [
+      "Define charter",
+      "Susun piagam proyek",
+      3,
+      "PM",
+      "Charter",
+      "Piagam proyek",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Planning",
+    "id": "Perencanaan",
+    "tasks": [
+     [
+      "Plan scope and schedule",
+      "Rencanakan ruang lingkup dan jadwal",
+      5,
+      "PM",
+      "Project plan",
+      "Rencana proyek",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Execution",
+    "id": "Pelaksanaan",
+    "tasks": [
+     [
+      "Produce deliverables",
+      "Kerjakan hasil proyek",
+      20,
+      "LEAD",
+      "Deliverables",
+      "Hasil proyek",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Closure",
+    "id": "Penutupan",
+    "tasks": [
+     [
+      "Review and accept",
+      "Tinjau dan terima hasil",
+      3,
+      "QA",
+      "Acceptance record",
+      "Berita acara penerimaan",
+      false
+     ],
+     [
+      "Close and record lessons",
+      "Tutup proyek dan catat pembelajaran",
+      2,
+      "PM",
+      "Closure report",
+      "Laporan penutupan",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Scope grows without change control",
+    "id": "Ruang lingkup bertambah tanpa kendali perubahan"
+   },
+   {
+    "en": "Key people unavailable",
+    "id": "Personel kunci tidak tersedia"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Milestones met on time",
+    "id": "Tonggak tercapai tepat waktu"
+   },
+   {
+    "en": "Cost variance",
+    "id": "Varians biaya"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Deliverables meet acceptance criteria",
+    "id": "Hasil memenuhi kriteria penerimaan"
+   }
+  ]
+ },
+ "software": {
+  "name": {
+   "en": "Software and IT",
+   "id": "Perangkat lunak dan TI"
+  },
+  "methodology": "Agile / Scrum",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "BA": {
+    "en": "Business Analyst",
+    "id": "Analis Bisnis"
+   },
+   "ARC": {
+    "en": "Architect",
+    "id": "Arsitek"
+   },
+   "DEV": {
+    "en": "Developers",
+    "id": "Pengembang"
+   },
+   "QA": {
+    "en": "QA Engineer",
+    "id": "Penguji"
+   },
+   "OPS": {
+    "en": "Operations",
+    "id": "Operasional"
+   }
+  },
+  "phases": [
+   {
+    "en": "Discovery",
+    "id": "Penggalian kebutuhan",
+    "tasks": [
+     [
+      "Gather requirements",
+      "Kumpulkan kebutuhan",
+      8,
+      "BA",
+      "Product backlog",
+      "Backlog produk",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Design",
+    "id": "Perancangan",
+    "tasks": [
+     [
+      "Design architecture",
+      "Rancang arsitektur",
+      6,
+      "ARC",
+      "Architecture design",
+      "Desain arsitektur",
+      false
+     ],
+     [
+      "Design user experience",
+      "Rancang pengalaman pengguna",
+      6,
+      "BA",
+      "UX prototype",
+      "Prototipe UX",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Build",
+    "id": "Pembangunan",
+    "tasks": [
+     [
+      "Build features in sprints",
+      "Bangun fitur per sprint",
+      30,
+      "DEV",
+      "Working increment",
+      "Inkremen berfungsi",
+      false
+     ],
+     [
+      "Prepare test cases and environment",
+      "Siapkan kasus uji dan lingkungan",
+      10,
+      "QA",
+      "Test suite",
+      "Rangkaian uji",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Verification",
+    "id": "Verifikasi",
+    "tasks": [
+     [
+      "System and security testing",
+      "Uji sistem dan keamanan",
+      8,
+      "QA",
+      "Test report",
+      "Laporan uji",
+      false
+     ],
+     [
+      "User acceptance testing",
+      "Uji penerimaan pengguna",
+      5,
+      "BA",
+      "UAT sign-off",
+      "Persetujuan UAT",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Release",
+    "id": "Rilis",
+    "tasks": [
+     [
+      "Deploy to production",
+      "Terapkan ke produksi",
+      2,
+      "OPS",
+      "Released system",
+      "Sistem dirilis",
+      false
+     ],
+     [
+      "Hypercare and handover",
+      "Pendampingan dan serah terima",
+      10,
+      "OPS",
+      "Handover record",
+      "Berita acara serah terima",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Requirements change late",
+    "id": "Kebutuhan berubah di akhir"
+   },
+   {
+    "en": "Integration with existing systems fails",
+    "id": "Integrasi dengan sistem lama gagal"
+   },
+   {
+    "en": "Security findings delay release",
+    "id": "Temuan keamanan menunda rilis"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Velocity trend",
+    "id": "Tren velocity"
+   },
+   {
+    "en": "Escaped defects",
+    "id": "Cacat lolos ke produksi"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Critical defects closed",
+    "id": "Cacat kritis sudah ditutup"
+   },
+   {
+    "en": "Rollback plan tested",
+    "id": "Rencana rollback sudah diuji"
+   }
+  ]
+ },
+ "construction": {
+  "name": {
+   "en": "Construction",
+   "id": "Konstruksi"
+  },
+  "methodology": "Waterfall with phase gates",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "DES": {
+    "en": "Design Consultant",
+    "id": "Konsultan Perencana"
+   },
+   "QS": {
+    "en": "Quantity Surveyor",
+    "id": "Estimator"
+   },
+   "SITE": {
+    "en": "Site Manager",
+    "id": "Manajer Lapangan"
+   },
+   "HSE": {
+    "en": "HSE Officer",
+    "id": "Petugas K3"
+   },
+   "QC": {
+    "en": "QC Inspector",
+    "id": "Pengawas Mutu"
+   }
+  },
+  "phases": [
+   {
+    "en": "Feasibility and design",
+    "id": "Kelayakan dan desain",
+    "tasks": [
+     [
+      "Site survey and investigation",
+      "Survei dan penyelidikan lokasi",
+      10,
+      "DES",
+      "Survey report",
+      "Laporan survei",
+      false
+     ],
+     [
+      "Detailed engineering design",
+      "Desain teknis rinci",
+      25,
+      "DES",
+      "Design drawings",
+      "Gambar desain",
+      false
+     ],
+     [
+      "Bill of quantities and budget",
+      "Susun RAB dan BOQ",
+      8,
+      "QS",
+      "BOQ",
+      "BOQ dan RAB",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Permits and procurement",
+    "id": "Perizinan dan pengadaan",
+    "tasks": [
+     [
+      "Obtain permits",
+      "Urus perizinan",
+      20,
+      "PM",
+      "Permits",
+      "Izin terbit",
+      false
+     ],
+     [
+      "Procure materials and subcontractors",
+      "Pengadaan material dan subkontraktor",
+      20,
+      "QS",
+      "Contracts",
+      "Kontrak",
+      true
+     ],
+     [
+      "Site safety plan",
+      "Rencana K3 lapangan",
+      5,
+      "HSE",
+      "Safety plan",
+      "Rencana K3",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Construction",
+    "id": "Pelaksanaan konstruksi",
+    "tasks": [
+     [
+      "Site preparation and foundation",
+      "Persiapan lahan dan pondasi",
+      25,
+      "SITE",
+      "Foundation",
+      "Pondasi",
+      false
+     ],
+     [
+      "Structure",
+      "Pekerjaan struktur",
+      45,
+      "SITE",
+      "Structure",
+      "Struktur",
+      false
+     ],
+     [
+      "MEP and finishing",
+      "Pekerjaan MEP dan finishing",
+      35,
+      "SITE",
+      "Finished works",
+      "Pekerjaan selesai",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Handover",
+    "id": "Serah terima",
+    "tasks": [
+     [
+      "Inspection and defect list",
+      "Inspeksi dan daftar cacat",
+      7,
+      "QC",
+      "Punch list",
+      "Daftar cacat",
+      false
+     ],
+     [
+      "Rectify and hand over",
+      "Perbaikan dan serah terima",
+      10,
+      "SITE",
+      "Handover certificate",
+      "Berita acara serah terima",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Weather delays site work",
+    "id": "Cuaca menunda pekerjaan lapangan"
+   },
+   {
+    "en": "Permit approval delayed",
+    "id": "Persetujuan izin terlambat"
+   },
+   {
+    "en": "Material price or supply changes",
+    "id": "Harga atau pasokan material berubah"
+   },
+   {
+    "en": "Site accident",
+    "id": "Kecelakaan kerja"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Physical progress versus S-curve",
+    "id": "Progres fisik terhadap kurva S"
+   },
+   {
+    "en": "Safety incidents",
+    "id": "Insiden K3"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Hold points inspected before cover-up",
+    "id": "Hold point diperiksa sebelum ditutup"
+   },
+   {
+    "en": "As-built drawings delivered",
+    "id": "Gambar as-built diserahkan"
+   }
+  ]
+ },
+ "telecom": {
+  "name": {
+   "en": "Telecommunications",
+   "id": "Telekomunikasi"
+  },
+  "methodology": "Hybrid with site waves",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "RF": {
+    "en": "RF Planning",
+    "id": "Perencanaan RF"
+   },
+   "TX": {
+    "en": "Transmission/IP",
+    "id": "Transmisi/IP"
+   },
+   "FOPS": {
+    "en": "Field Operations",
+    "id": "Operasi Lapangan"
+   },
+   "RAN": {
+    "en": "RAN Engineering",
+    "id": "Rekayasa RAN"
+   },
+   "NOC": {
+    "en": "NOC Operations",
+    "id": "Operasi NOC"
+   }
+  },
+  "phases": [
+   {
+    "en": "Planning",
+    "id": "Perencanaan",
+    "tasks": [
+     [
+      "Site survey",
+      "Survei site",
+      10,
+      "FOPS",
+      "Survey reports",
+      "Laporan survei",
+      false
+     ],
+     [
+      "RF and transmission design",
+      "Desain RF dan transmisi",
+      8,
+      "RF",
+      "Design pack",
+      "Paket desain",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Readiness",
+    "id": "Kesiapan",
+    "tasks": [
+     [
+      "Equipment procurement",
+      "Pengadaan perangkat",
+      20,
+      "PM",
+      "Equipment on site",
+      "Perangkat tiba",
+      false
+     ],
+     [
+      "Transmission upgrade",
+      "Peningkatan transmisi",
+      15,
+      "TX",
+      "Link ready",
+      "Link siap",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Implementation",
+    "id": "Implementasi",
+    "tasks": [
+     [
+      "Hardware installation",
+      "Instalasi perangkat",
+      15,
+      "FOPS",
+      "Installed sites",
+      "Site terpasang",
+      false
+     ],
+     [
+      "Integration and commissioning",
+      "Integrasi dan commissioning",
+      10,
+      "RAN",
+      "Sites on air",
+      "Site on air",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Acceptance",
+    "id": "Penerimaan",
+    "tasks": [
+     [
+      "KPI optimization",
+      "Optimasi KPI",
+      8,
+      "RF",
+      "KPI report",
+      "Laporan KPI",
+      false
+     ],
+     [
+      "Acceptance and handover to NOC",
+      "Uji terima dan serah terima ke NOC",
+      5,
+      "NOC",
+      "Acceptance certificate",
+      "Berita acara uji terima",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Vendor delivery slips",
+    "id": "Pengiriman vendor terlambat"
+   },
+   {
+    "en": "Transmission not ready",
+    "id": "Transmisi belum siap"
+   },
+   {
+    "en": "Site access refused",
+    "id": "Akses site ditolak"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Sites accepted",
+    "id": "Site diterima"
+   },
+   {
+    "en": "Network KPI thresholds",
+    "id": "Ambang KPI jaringan"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Acceptance test passed per site",
+    "id": "Uji terima lulus per site"
+   }
+  ]
+ },
+ "manufacturing": {
+  "name": {
+   "en": "Manufacturing",
+   "id": "Manufaktur"
+  },
+  "methodology": "Stage-gate",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "ENG": {
+    "en": "Product Engineer",
+    "id": "Insinyur Produk"
+   },
+   "PROC": {
+    "en": "Procurement",
+    "id": "Pengadaan"
+   },
+   "PROD": {
+    "en": "Production",
+    "id": "Produksi"
+   },
+   "QA": {
+    "en": "Quality",
+    "id": "Mutu"
+   }
+  },
+  "phases": [
+   {
+    "en": "Concept",
+    "id": "Konsep",
+    "tasks": [
+     [
+      "Define product requirements",
+      "Tetapkan kebutuhan produk",
+      8,
+      "ENG",
+      "Requirement spec",
+      "Spesifikasi kebutuhan",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Design",
+    "id": "Desain",
+    "tasks": [
+     [
+      "Design product and process",
+      "Rancang produk dan proses",
+      20,
+      "ENG",
+      "Drawings and process flow",
+      "Gambar dan alur proses",
+      false
+     ],
+     [
+      "Build and test prototype",
+      "Buat dan uji prototipe",
+      15,
+      "ENG",
+      "Validated prototype",
+      "Prototipe tervalidasi",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Industrialisation",
+    "id": "Industrialisasi",
+    "tasks": [
+     [
+      "Source tooling and materials",
+      "Pengadaan tooling dan material",
+      30,
+      "PROC",
+      "Tooling and supply",
+      "Tooling dan pasokan",
+      false
+     ],
+     [
+      "Install line and train operators",
+      "Pasang lini dan latih operator",
+      15,
+      "PROD",
+      "Ready line",
+      "Lini siap",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Launch",
+    "id": "Peluncuran",
+    "tasks": [
+     [
+      "Pilot run",
+      "Produksi percobaan",
+      8,
+      "PROD",
+      "Pilot batch",
+      "Batch percobaan",
+      false
+     ],
+     [
+      "Quality approval",
+      "Persetujuan mutu",
+      5,
+      "QA",
+      "Production approval",
+      "Persetujuan produksi",
+      false
+     ],
+     [
+      "Ramp up",
+      "Naikkan kapasitas",
+      15,
+      "PROD",
+      "Stable output",
+      "Output stabil",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Tooling delivery delayed",
+    "id": "Pengiriman tooling terlambat"
+   },
+   {
+    "en": "Process capability below target",
+    "id": "Kapabilitas proses di bawah target"
+   },
+   {
+    "en": "Single-source supplier",
+    "id": "Pemasok tunggal"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "First pass yield",
+    "id": "First pass yield"
+   },
+   {
+    "en": "Unit cost against target",
+    "id": "Biaya per unit terhadap target"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Pilot batch meets specification",
+    "id": "Batch percobaan sesuai spesifikasi"
+   }
+  ]
+ },
+ "event": {
+  "name": {
+   "en": "Event",
+   "id": "Acara"
+  },
+  "methodology": "Waterfall with a fixed date",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "PROG": {
+    "en": "Programme Lead",
+    "id": "Koordinator Acara"
+   },
+   "LOG": {
+    "en": "Logistics",
+    "id": "Logistik"
+   },
+   "MKT": {
+    "en": "Marketing",
+    "id": "Pemasaran"
+   },
+   "FIN": {
+    "en": "Finance",
+    "id": "Keuangan"
+   }
+  },
+  "phases": [
+   {
+    "en": "Concept",
+    "id": "Konsep",
+    "tasks": [
+     [
+      "Set objectives and budget",
+      "Tetapkan tujuan dan anggaran",
+      5,
+      "PM",
+      "Event brief",
+      "Brief acara",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Arrangements",
+    "id": "Persiapan",
+    "tasks": [
+     [
+      "Book venue and vendors",
+      "Pesan tempat dan vendor",
+      15,
+      "LOG",
+      "Confirmed bookings",
+      "Pemesanan terkonfirmasi",
+      false
+     ],
+     [
+      "Confirm programme and speakers",
+      "Konfirmasi susunan acara dan pembicara",
+      20,
+      "PROG",
+      "Programme",
+      "Susunan acara",
+      true
+     ],
+     [
+      "Promotion and registration",
+      "Promosi dan pendaftaran",
+      30,
+      "MKT",
+      "Registrations",
+      "Daftar peserta",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Delivery",
+    "id": "Pelaksanaan",
+    "tasks": [
+     [
+      "Rehearsal and set-up",
+      "Gladi dan pemasangan",
+      3,
+      "LOG",
+      "Ready venue",
+      "Tempat siap",
+      false
+     ],
+     [
+      "Run event",
+      "Laksanakan acara",
+      2,
+      "PROG",
+      "Event delivered",
+      "Acara terlaksana",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Wrap-up",
+    "id": "Penutupan",
+    "tasks": [
+     [
+      "Settle payments and evaluate",
+      "Selesaikan pembayaran dan evaluasi",
+      7,
+      "FIN",
+      "Evaluation report",
+      "Laporan evaluasi",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Speaker or vendor cancels",
+    "id": "Pembicara atau vendor batal"
+   },
+   {
+    "en": "Registrations below target",
+    "id": "Pendaftaran di bawah target"
+   },
+   {
+    "en": "Crowd safety incident",
+    "id": "Insiden keselamatan pengunjung"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Attendance against target",
+    "id": "Kehadiran terhadap target"
+   },
+   {
+    "en": "Attendee satisfaction",
+    "id": "Kepuasan peserta"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Permits and safety plan confirmed",
+    "id": "Izin dan rencana keselamatan terkonfirmasi"
+   }
+  ]
+ },
+ "marketing": {
+  "name": {
+   "en": "Marketing campaign",
+   "id": "Kampanye pemasaran"
+  },
+  "methodology": "Agile / Kanban",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "STR": {
+    "en": "Strategist",
+    "id": "Ahli Strategi"
+   },
+   "CRE": {
+    "en": "Creative Team",
+    "id": "Tim Kreatif"
+   },
+   "MED": {
+    "en": "Media Buyer",
+    "id": "Tim Media"
+   },
+   "ANL": {
+    "en": "Analyst",
+    "id": "Analis"
+   }
+  },
+  "phases": [
+   {
+    "en": "Strategy",
+    "id": "Strategi",
+    "tasks": [
+     [
+      "Research audience and set targets",
+      "Riset audiens dan tetapkan target",
+      7,
+      "STR",
+      "Campaign brief",
+      "Brief kampanye",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Production",
+    "id": "Produksi",
+    "tasks": [
+     [
+      "Create content and assets",
+      "Buat konten dan materi",
+      15,
+      "CRE",
+      "Approved assets",
+      "Materi disetujui",
+      false
+     ],
+     [
+      "Plan and book media",
+      "Rencanakan dan pesan media",
+      8,
+      "MED",
+      "Media plan",
+      "Rencana media",
+      true
+     ],
+     [
+      "Set up tracking",
+      "Siapkan pelacakan",
+      4,
+      "ANL",
+      "Tracking plan",
+      "Rencana pelacakan",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Launch",
+    "id": "Peluncuran",
+    "tasks": [
+     [
+      "Run campaign and optimise",
+      "Jalankan dan optimasi kampanye",
+      25,
+      "MED",
+      "Live campaign",
+      "Kampanye berjalan",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Review",
+    "id": "Evaluasi",
+    "tasks": [
+     [
+      "Measure results",
+      "Ukur hasil",
+      5,
+      "ANL",
+      "Performance report",
+      "Laporan kinerja",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Asset approval delayed",
+    "id": "Persetujuan materi terlambat"
+   },
+   {
+    "en": "Cost per result above target",
+    "id": "Biaya per hasil di atas target"
+   },
+   {
+    "en": "Public complaint about content",
+    "id": "Keluhan publik atas konten"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Conversion rate",
+    "id": "Tingkat konversi"
+   },
+   {
+    "en": "Cost per acquisition",
+    "id": "Biaya per akuisisi"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Claims reviewed before publication",
+    "id": "Klaim ditinjau sebelum terbit"
+   }
+  ]
+ },
+ "healthcare": {
+  "name": {
+   "en": "Healthcare service implementation",
+   "id": "Implementasi layanan kesehatan"
+  },
+  "methodology": "Hybrid",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "CLIN": {
+    "en": "Clinical Lead",
+    "id": "Penanggung Jawab Klinis"
+   },
+   "IT": {
+    "en": "IT Team",
+    "id": "Tim TI"
+   },
+   "QA": {
+    "en": "Quality and Patient Safety",
+    "id": "Mutu dan Keselamatan Pasien"
+   },
+   "TRN": {
+    "en": "Training Team",
+    "id": "Tim Pelatihan"
+   }
+  },
+  "phases": [
+   {
+    "en": "Assessment",
+    "id": "Asesmen",
+    "tasks": [
+     [
+      "Map current service and needs",
+      "Petakan layanan dan kebutuhan",
+      10,
+      "CLIN",
+      "Needs assessment",
+      "Hasil asesmen",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Design",
+    "id": "Desain",
+    "tasks": [
+     [
+      "Design workflow and safety controls",
+      "Rancang alur kerja dan kontrol keselamatan",
+      12,
+      "CLIN",
+      "Procedures",
+      "SPO",
+      false
+     ],
+     [
+      "Privacy and compliance review",
+      "Tinjauan privasi dan kepatuhan",
+      8,
+      "QA",
+      "Review record",
+      "Catatan tinjauan",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Implementation",
+    "id": "Implementasi",
+    "tasks": [
+     [
+      "Set up facilities and systems",
+      "Siapkan fasilitas dan sistem",
+      20,
+      "IT",
+      "Ready environment",
+      "Lingkungan siap",
+      false
+     ],
+     [
+      "Train staff",
+      "Latih staf",
+      8,
+      "TRN",
+      "Training records",
+      "Catatan pelatihan",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Go-live",
+    "id": "Mulai layanan",
+    "tasks": [
+     [
+      "Pilot in one unit",
+      "Uji coba di satu unit",
+      15,
+      "CLIN",
+      "Pilot results",
+      "Hasil uji coba",
+      false
+     ],
+     [
+      "Roll out and hand over",
+      "Perluas dan serah terima",
+      15,
+      "PM",
+      "Handover record",
+      "Berita acara serah terima",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Patient safety event during transition",
+    "id": "Insiden keselamatan pasien saat transisi"
+   },
+   {
+    "en": "Patient data exposure",
+    "id": "Kebocoran data pasien"
+   },
+   {
+    "en": "Staff adoption is low",
+    "id": "Adopsi staf rendah"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Staff trained",
+    "id": "Staf terlatih"
+   },
+   {
+    "en": "Safety incidents",
+    "id": "Insiden keselamatan"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Clinical lead approves procedures",
+    "id": "Penanggung jawab klinis menyetujui SPO"
+   }
+  ]
+ },
+ "education": {
+  "name": {
+   "en": "Education and training",
+   "id": "Pendidikan dan pelatihan"
+  },
+  "methodology": "Hybrid (ADDIE)",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "ID": {
+    "en": "Instructional Designer",
+    "id": "Perancang Pembelajaran"
+   },
+   "SME": {
+    "en": "Subject Expert",
+    "id": "Ahli Materi"
+   },
+   "FAC": {
+    "en": "Facilitator",
+    "id": "Fasilitator"
+   },
+   "ADM": {
+    "en": "Administration",
+    "id": "Administrasi"
+   }
+  },
+  "phases": [
+   {
+    "en": "Analysis",
+    "id": "Analisis",
+    "tasks": [
+     [
+      "Training needs analysis",
+      "Analisis kebutuhan pelatihan",
+      7,
+      "ID",
+      "Needs report",
+      "Laporan kebutuhan",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Design and development",
+    "id": "Desain dan pengembangan",
+    "tasks": [
+     [
+      "Design curriculum",
+      "Rancang kurikulum",
+      8,
+      "ID",
+      "Curriculum",
+      "Kurikulum",
+      false
+     ],
+     [
+      "Develop materials",
+      "Kembangkan materi",
+      20,
+      "SME",
+      "Learning materials",
+      "Materi ajar",
+      false
+     ],
+     [
+      "Arrange participants and venue",
+      "Atur peserta dan tempat",
+      10,
+      "ADM",
+      "Schedule",
+      "Jadwal",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Delivery",
+    "id": "Pelaksanaan",
+    "tasks": [
+     [
+      "Pilot class",
+      "Kelas percontohan",
+      3,
+      "FAC",
+      "Pilot feedback",
+      "Umpan balik",
+      false
+     ],
+     [
+      "Deliver programme",
+      "Selenggarakan program",
+      20,
+      "FAC",
+      "Attendance and results",
+      "Kehadiran dan hasil",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Evaluation",
+    "id": "Evaluasi",
+    "tasks": [
+     [
+      "Evaluate learning outcomes",
+      "Evaluasi hasil belajar",
+      5,
+      "ID",
+      "Evaluation report",
+      "Laporan evaluasi",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Participants unavailable",
+    "id": "Peserta tidak dapat hadir"
+   },
+   {
+    "en": "Materials not ready on time",
+    "id": "Materi belum siap tepat waktu"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Completion rate",
+    "id": "Tingkat kelulusan"
+   },
+   {
+    "en": "Assessment score gain",
+    "id": "Peningkatan nilai asesmen"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Materials reviewed by subject expert",
+    "id": "Materi ditinjau ahli"
+   }
+  ]
+ },
+ "government": {
+  "name": {
+   "en": "Government procurement programme",
+   "id": "Pengadaan pemerintah"
+  },
+  "methodology": "Waterfall with formal approvals",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "PPK": {
+    "en": "Commitment Officer",
+    "id": "Pejabat Pembuat Komitmen"
+   },
+   "PROC": {
+    "en": "Procurement Committee",
+    "id": "Pokja Pengadaan"
+   },
+   "VEN": {
+    "en": "Provider",
+    "id": "Penyedia"
+   },
+   "INSP": {
+    "en": "Acceptance Committee",
+    "id": "Panitia Penerima Hasil"
+   }
+  },
+  "phases": [
+   {
+    "en": "Preparation",
+    "id": "Persiapan",
+    "tasks": [
+     [
+      "Needs and terms of reference",
+      "Susun kebutuhan dan KAK",
+      15,
+      "PPK",
+      "Terms of reference",
+      "KAK",
+      false
+     ],
+     [
+      "Cost estimate and budget confirmation",
+      "Susun HPS dan konfirmasi anggaran",
+      8,
+      "PPK",
+      "Estimate",
+      "HPS",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Selection",
+    "id": "Pemilihan penyedia",
+    "tasks": [
+     [
+      "Run selection process",
+      "Laksanakan pemilihan",
+      30,
+      "PROC",
+      "Selection result",
+      "Hasil pemilihan",
+      false
+     ],
+     [
+      "Sign contract",
+      "Tanda tangani kontrak",
+      7,
+      "PPK",
+      "Contract",
+      "Kontrak",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Contract execution",
+    "id": "Pelaksanaan kontrak",
+    "tasks": [
+     [
+      "Deliver goods or services",
+      "Penyedia melaksanakan pekerjaan",
+      60,
+      "VEN",
+      "Delivered work",
+      "Hasil pekerjaan",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Acceptance and payment",
+    "id": "Serah terima dan pembayaran",
+    "tasks": [
+     [
+      "Inspect and accept",
+      "Periksa dan terima hasil",
+      7,
+      "INSP",
+      "Acceptance minutes",
+      "BAST",
+      false
+     ],
+     [
+      "Payment and archive",
+      "Pembayaran dan arsip",
+      10,
+      "PPK",
+      "Payment record",
+      "Bukti pembayaran",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Selection fails and must be repeated",
+    "id": "Pemilihan gagal dan harus diulang"
+   },
+   {
+    "en": "Budget year ends before completion",
+    "id": "Tahun anggaran berakhir sebelum selesai"
+   },
+   {
+    "en": "Audit finding on documentation",
+    "id": "Temuan audit atas dokumentasi"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Budget absorption",
+    "id": "Penyerapan anggaran"
+   },
+   {
+    "en": "Contract delivered on time",
+    "id": "Kontrak selesai tepat waktu"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Documents complete for audit",
+    "id": "Dokumen lengkap untuk audit"
+   },
+   {
+    "en": "Applicable procurement regulation confirmed",
+    "id": "Peraturan pengadaan yang berlaku sudah dipastikan"
+   }
+  ]
+ },
+ "energy-mining": {
+  "name": {
+   "en": "Energy and mining",
+   "id": "Energi dan pertambangan"
+  },
+  "methodology": "Stage-gate",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "ENG": {
+    "en": "Engineering",
+    "id": "Rekayasa"
+   },
+   "HSE": {
+    "en": "HSE",
+    "id": "K3 dan Lingkungan"
+   },
+   "PROC": {
+    "en": "Procurement",
+    "id": "Pengadaan"
+   },
+   "CONS": {
+    "en": "Construction",
+    "id": "Konstruksi"
+   },
+   "COM": {
+    "en": "Commissioning",
+    "id": "Komisioning"
+   }
+  },
+  "phases": [
+   {
+    "en": "Study",
+    "id": "Studi",
+    "tasks": [
+     [
+      "Define study basis",
+      "Tetapkan dasar studi",
+      5,
+      "PM",
+      "Study basis",
+      "Dasar studi",
+      false
+     ],
+     [
+      "Feasibility study",
+      "Studi kelayakan",
+      40,
+      "ENG",
+      "Feasibility report",
+      "Laporan kelayakan",
+      false
+     ],
+     [
+      "Environmental and permit process",
+      "Proses lingkungan dan perizinan",
+      60,
+      "HSE",
+      "Approvals",
+      "Persetujuan",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Engineering and procurement",
+    "id": "Rekayasa dan pengadaan",
+    "tasks": [
+     [
+      "Detailed engineering",
+      "Rekayasa rinci",
+      45,
+      "ENG",
+      "Engineering package",
+      "Paket rekayasa",
+      false
+     ],
+     [
+      "Procure long-lead equipment",
+      "Pengadaan peralatan long-lead",
+      90,
+      "PROC",
+      "Equipment",
+      "Peralatan",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Construction",
+    "id": "Konstruksi",
+    "tasks": [
+     [
+      "Construct and install",
+      "Bangun dan pasang",
+      100,
+      "CONS",
+      "Installed facility",
+      "Fasilitas terpasang",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Start-up",
+    "id": "Pengoperasian awal",
+    "tasks": [
+     [
+      "Commission and test",
+      "Komisioning dan uji",
+      25,
+      "COM",
+      "Commissioning records",
+      "Catatan komisioning",
+      false
+     ],
+     [
+      "Hand over to operations",
+      "Serah terima ke operasi",
+      7,
+      "PM",
+      "Handover record",
+      "Berita acara serah terima",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Permit or community approval delayed",
+    "id": "Izin atau persetujuan masyarakat terlambat"
+   },
+   {
+    "en": "Long-lead equipment late",
+    "id": "Peralatan long-lead terlambat"
+   },
+   {
+    "en": "Serious safety or environmental incident",
+    "id": "Insiden K3 atau lingkungan serius"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Total recordable incident rate",
+    "id": "Tingkat insiden tercatat"
+   },
+   {
+    "en": "Schedule performance",
+    "id": "Kinerja jadwal"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Pre-start safety review completed",
+    "id": "Tinjauan keselamatan pra-start selesai"
+   }
+  ]
+ },
+ "research": {
+  "name": {
+   "en": "Research and development",
+   "id": "Penelitian dan pengembangan"
+  },
+  "methodology": "Iterative with review gates",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "PI": {
+    "en": "Principal Investigator",
+    "id": "Peneliti Utama"
+   },
+   "RES": {
+    "en": "Researchers",
+    "id": "Tim Peneliti"
+   },
+   "ETH": {
+    "en": "Ethics and Review",
+    "id": "Etik dan Peninjau"
+   }
+  },
+  "phases": [
+   {
+    "en": "Proposal",
+    "id": "Proposal",
+    "tasks": [
+     [
+      "Review literature and define questions",
+      "Tinjau pustaka dan rumuskan pertanyaan",
+      20,
+      "PI",
+      "Proposal",
+      "Proposal",
+      false
+     ],
+     [
+      "Ethics and funding review",
+      "Tinjauan etik dan pendanaan",
+      20,
+      "ETH",
+      "Approval",
+      "Persetujuan",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Study",
+    "id": "Pelaksanaan studi",
+    "tasks": [
+     [
+      "Collect data or build experiments",
+      "Kumpulkan data atau jalankan eksperimen",
+      60,
+      "RES",
+      "Dataset",
+      "Data",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Analysis",
+    "id": "Analisis",
+    "tasks": [
+     [
+      "Analyse results",
+      "Analisis hasil",
+      25,
+      "RES",
+      "Findings",
+      "Temuan",
+      false
+     ],
+     [
+      "Independent review",
+      "Tinjauan independen",
+      10,
+      "ETH",
+      "Review notes",
+      "Catatan tinjauan",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Dissemination",
+    "id": "Diseminasi",
+    "tasks": [
+     [
+      "Report and publish",
+      "Laporkan dan publikasikan",
+      20,
+      "PI",
+      "Final report",
+      "Laporan akhir",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Recruitment or data access is slow",
+    "id": "Rekrutmen atau akses data lambat"
+   },
+   {
+    "en": "Results are inconclusive",
+    "id": "Hasil tidak konklusif"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Gate reviews passed",
+    "id": "Gate review lulus"
+   },
+   {
+    "en": "Data collected against plan",
+    "id": "Data terkumpul terhadap rencana"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Methods and data are documented",
+    "id": "Metode dan data terdokumentasi"
+   }
+  ]
+ },
+ "relocation": {
+  "name": {
+   "en": "Operations change and office relocation",
+   "id": "Perubahan operasional dan pindah kantor"
+  },
+  "methodology": "Waterfall",
+  "roles": {
+   "PM": {
+    "en": "Project Manager",
+    "id": "Manajer Proyek"
+   },
+   "FAC": {
+    "en": "Facilities",
+    "id": "Fasilitas"
+   },
+   "IT": {
+    "en": "IT Team",
+    "id": "Tim TI"
+   },
+   "HR": {
+    "en": "HR and Communication",
+    "id": "SDM dan Komunikasi"
+   },
+   "OPS": {
+    "en": "Operations",
+    "id": "Operasional"
+   }
+  },
+  "phases": [
+   {
+    "en": "Planning",
+    "id": "Perencanaan",
+    "tasks": [
+     [
+      "Define needs and inventory",
+      "Tetapkan kebutuhan dan inventaris",
+      8,
+      "OPS",
+      "Inventory and requirements",
+      "Inventaris dan kebutuhan",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Preparation",
+    "id": "Persiapan",
+    "tasks": [
+     [
+      "Prepare new site",
+      "Siapkan lokasi baru",
+      25,
+      "FAC",
+      "Ready site",
+      "Lokasi siap",
+      false
+     ],
+     [
+      "Set up network and systems",
+      "Siapkan jaringan dan sistem",
+      12,
+      "IT",
+      "Working systems",
+      "Sistem berfungsi",
+      true
+     ],
+     [
+      "Communicate with staff",
+      "Sosialisasi ke karyawan",
+      5,
+      "HR",
+      "Announcements",
+      "Pengumuman",
+      true
+     ]
+    ]
+   },
+   {
+    "en": "Cutover",
+    "id": "Peralihan",
+    "tasks": [
+     [
+      "Move and switch over",
+      "Pindah dan alihkan operasi",
+      3,
+      "OPS",
+      "Operating at new site",
+      "Beroperasi di lokasi baru",
+      false
+     ]
+    ]
+   },
+   {
+    "en": "Stabilisation",
+    "id": "Stabilisasi",
+    "tasks": [
+     [
+      "Resolve issues and close",
+      "Selesaikan masalah dan tutup",
+      10,
+      "PM",
+      "Closure record",
+      "Catatan penutupan",
+      false
+     ]
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "en": "Business interruption during cutover",
+    "id": "Operasi terganggu saat peralihan"
+   },
+   {
+    "en": "Network not ready on moving day",
+    "id": "Jaringan belum siap saat pindah"
+   }
+  ],
+  "kpis": [
+   {
+    "en": "Downtime hours",
+    "id": "Jam henti operasi"
+   },
+   {
+    "en": "Open issues after move",
+    "id": "Masalah terbuka setelah pindah"
+   }
+  ],
+  "checks": [
+   {
+    "en": "Critical services tested at new site",
+    "id": "Layanan kritis diuji di lokasi baru"
+   }
+  ]
+ }
+}

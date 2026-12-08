@@ -1,0 +1,4 @@
+wbs_id,activity,Sponsor,Project Manager,Technical Lead,Quality,Operations
+1.1,Gather requirements,I,A,R,C,C
+1.2,Design,I,A,R,C,I
+1.3,Design approved,A,R,C,I,I

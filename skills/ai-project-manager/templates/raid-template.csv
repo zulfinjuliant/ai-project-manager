@@ -1,0 +1,5 @@
+register,id,description,probability,impact,severity,category_or_scope,owner,due_or_required_date,mitigation_or_resolution,contingency,status
+Risk,RSK-001,,,,,,,,,,Open
+Assumption,ASM-001,,,,,,,,,,Open
+Issue,ISS-001,,,,,,,,,,Open
+Dependency,DEP-001,,,,,Internal,,,,,Open

@@ -1,0 +1,5 @@
+id,name,type,parent,description,deliverable,owner,duration,predecessors,priority,status,acceptance_criteria,budget
+1,Phase 1,summary,,First phase,,,,,,,,
+1.1,Gather requirements,task,1,Collect and confirm needs,Requirements list,,5,,High,Not Started,Signed by sponsor,
+1.2,Design,task,1,Design the solution,Design document,,8,1.1,Medium,Not Started,Design review passed,
+1.3,Design approved,milestone,1,Gate,Approval record,,0,1.2:FS:0,High,Not Started,Approval recorded,

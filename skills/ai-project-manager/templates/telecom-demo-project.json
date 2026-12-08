@@ -1,0 +1,2405 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "TELCO-2026-001",
+    "name": "4G LTE and 5G NR Network Expansion Project",
+    "type": "Telecommunications Infrastructure",
+    "methodology": "Hybrid (phase gates, site waves)",
+    "language": "en",
+    "data_label": "DEMO DATA - all dates, people, costs and progress are simulated. Not results from a real network.",
+    "sponsor": "DEMO Sponsor (Network Director)",
+    "manager": "DEMO Project Manager",
+    "start_date": "2026-11-02",
+    "end_date": "2027-01-22",
+    "status_date": "2026-12-04",
+    "version": 1,
+    "currency": "USD",
+    "progress_weighting": "budget",
+    "risk_config": {
+      "scale": 5,
+      "high": 10,
+      "critical": 17
+    },
+    "business_case": "DEMO: add LTE capacity in congested clusters and introduce 5G NR coverage.",
+    "objectives": [
+      "Expand 60 LTE sites",
+      "Integrate 40 5G NR sites",
+      "Meet agreed acceptance KPIs",
+      "Hand over to NOC Operations within 12 weeks"
+    ],
+    "scope": [
+      "100 BTS/eNodeB/gNodeB sites: 60 LTE expansions and 40 5G NR integrations",
+      "Network configuration",
+      "Transmission readiness",
+      "Hardware installation",
+      "Site integration and commissioning",
+      "KPI optimization",
+      "Acceptance testing",
+      "Handover to operations"
+    ],
+    "out_of_scope": [
+      "New tower or civil construction",
+      "Spectrum acquisition",
+      "Core network replacement",
+      "Customer device programmes"
+    ],
+    "requirements": [
+      "Configuration follows the approved parameter plan",
+      "Every site passes acceptance testing before handover"
+    ],
+    "constraints": [
+      "12-week duration",
+      "Cutovers only in agreed maintenance windows",
+      "Budget including contingency is fixed"
+    ],
+    "success_criteria": [
+      "100 of 100 sites accepted",
+      "Agreed KPI thresholds met for the observation period",
+      "NOC sign-off of handover"
+    ],
+    "approvals": [
+      "Charter and baseline: Sponsor",
+      "Scope, schedule or budget change: Steering Committee",
+      "Site acceptance: QA and NOC Operations"
+    ]
+  },
+  "calendar": {
+    "working_days": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "holidays": [
+      "2026-12-25",
+      "2027-01-01"
+    ]
+  },
+  "resources": [
+    {
+      "id": "PM",
+      "name": "Project Manager",
+      "department": "PMO",
+      "role": "Project Manager",
+      "capacity_pct": 100,
+      "skills": [
+        "governance"
+      ],
+      "availability": "1 FTE (DEMO)"
+    },
+    {
+      "id": "RAN",
+      "name": "RAN Engineering",
+      "department": "Engineering",
+      "role": "RAN Engineering",
+      "capacity_pct": 600,
+      "skills": [
+        "ran-config"
+      ],
+      "availability": "6 FTE (DEMO)"
+    },
+    {
+      "id": "RFP",
+      "name": "RF Planning",
+      "department": "Engineering",
+      "role": "RF Planning",
+      "capacity_pct": 400,
+      "skills": [
+        "rf-design"
+      ],
+      "availability": "4 FTE (DEMO)"
+    },
+    {
+      "id": "TXI",
+      "name": "Transmission/IP",
+      "department": "Engineering",
+      "role": "Transmission/IP",
+      "capacity_pct": 400,
+      "skills": [
+        "ip-transport"
+      ],
+      "availability": "4 FTE (DEMO)"
+    },
+    {
+      "id": "CORE",
+      "name": "Core Network",
+      "department": "Engineering",
+      "role": "Core Network",
+      "capacity_pct": 300,
+      "skills": [
+        "core"
+      ],
+      "availability": "3 FTE (DEMO)"
+    },
+    {
+      "id": "FOPS",
+      "name": "Field Operations",
+      "department": "Operations",
+      "role": "Field Operations",
+      "capacity_pct": 1200,
+      "skills": [
+        "installation"
+      ],
+      "availability": "12 FTE (DEMO)"
+    },
+    {
+      "id": "QA",
+      "name": "Quality Assurance",
+      "department": "Quality",
+      "role": "Quality Assurance",
+      "capacity_pct": 300,
+      "skills": [
+        "testing"
+      ],
+      "availability": "3 FTE (DEMO)"
+    },
+    {
+      "id": "VEN",
+      "name": "Vendor Team",
+      "department": "Supplier",
+      "role": "Vendor Team",
+      "capacity_pct": 600,
+      "skills": [
+        "supply"
+      ],
+      "availability": "6 FTE (DEMO)"
+    },
+    {
+      "id": "NOC",
+      "name": "NOC Operations",
+      "department": "Operations",
+      "role": "NOC Operations",
+      "capacity_pct": 300,
+      "skills": [
+        "monitoring"
+      ],
+      "availability": "3 FTE (DEMO)"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "name": "Project Initiation",
+      "type": "summary",
+      "owner": "PM",
+      "description": "Project Initiation",
+      "status": "In Progress"
+    },
+    {
+      "id": "1.1",
+      "name": "Charter and mobilisation",
+      "type": "summary",
+      "parent": "1",
+      "owner": "PM",
+      "description": "Charter and mobilisation"
+    },
+    {
+      "id": "1.1.1",
+      "name": "Draft and approve project charter",
+      "type": "task",
+      "parent": "1.1",
+      "description": "Draft and approve project charter (DEMO)",
+      "deliverable": "Approved charter",
+      "acceptance_criteria": "Sponsor signature recorded",
+      "owner": "PM",
+      "duration": 3,
+      "predecessors": [],
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 15000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "PM",
+          "allocation": 60,
+          "planned_hours": 14,
+          "actual_hours": 15
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 15000
+      },
+      "actual_start": "2026-11-02",
+      "actual_finish": "2026-11-04",
+      "actual_cost": 15750
+    },
+    {
+      "id": "1.1.2",
+      "name": "Kickoff and stakeholder alignment",
+      "type": "task",
+      "parent": "1.1",
+      "description": "Kickoff and stakeholder alignment (DEMO)",
+      "deliverable": "Kickoff minutes",
+      "acceptance_criteria": "All teams confirm roles",
+      "owner": "PM",
+      "duration": 1,
+      "predecessors": [
+        {
+          "id": "1.1.1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 5000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "PM",
+          "allocation": 50,
+          "planned_hours": 4,
+          "actual_hours": 4
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 5000
+      },
+      "actual_start": "2026-11-05",
+      "actual_finish": "2026-11-05",
+      "actual_cost": 5250
+    },
+    {
+      "id": "1.2",
+      "name": "M1 Project initiated",
+      "type": "milestone",
+      "parent": "1",
+      "description": "M1 Project initiated (DEMO)",
+      "deliverable": "M1 Project initiated",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "1.1.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 0,
+      "origin": "demo",
+      "assignments": [],
+      "actual_finish": "2026-11-05"
+    },
+    {
+      "id": "2",
+      "name": "Planning and Site Readiness",
+      "type": "summary",
+      "owner": "PM",
+      "description": "Planning and Site Readiness",
+      "status": "In Progress"
+    },
+    {
+      "id": "2.1",
+      "name": "Survey and design",
+      "type": "summary",
+      "parent": "2",
+      "owner": "PM",
+      "description": "Survey and design"
+    },
+    {
+      "id": "2.1.1",
+      "name": "Survey 100 sites",
+      "type": "task",
+      "parent": "2.1",
+      "description": "Survey 100 sites (DEMO)",
+      "deliverable": "Survey reports",
+      "acceptance_criteria": "100 reports reviewed",
+      "owner": "FOPS",
+      "duration": 10,
+      "predecessors": [
+        {
+          "id": "1.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 110000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "FOPS",
+          "allocation": 400,
+          "planned_hours": 320,
+          "actual_hours": 336
+        },
+        {
+          "resource": "RFP",
+          "allocation": 100,
+          "planned_hours": 80,
+          "actual_hours": 84
+        }
+      ],
+      "cost_breakdown": {
+        "travel": 110000
+      },
+      "actual_start": "2026-11-06",
+      "actual_finish": "2026-11-19",
+      "actual_cost": 115500
+    },
+    {
+      "id": "2.1.2",
+      "name": "RF design and parameter plan",
+      "type": "task",
+      "parent": "2.1",
+      "description": "RF design and parameter plan (DEMO)",
+      "deliverable": "RF design pack",
+      "acceptance_criteria": "Design approved by RAN Engineering",
+      "owner": "RFP",
+      "duration": 8,
+      "predecessors": [
+        {
+          "id": "2.1.1",
+          "type": "SS",
+          "lag": 3
+        }
+      ],
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 90000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "RFP",
+          "allocation": 300,
+          "planned_hours": 192,
+          "actual_hours": 202
+        },
+        {
+          "resource": "RAN",
+          "allocation": 100,
+          "planned_hours": 64,
+          "actual_hours": 67
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 90000
+      },
+      "actual_start": "2026-11-11",
+      "actual_finish": "2026-11-20",
+      "actual_cost": 94500
+    },
+    {
+      "id": "2.2",
+      "name": "Transmission readiness",
+      "type": "summary",
+      "parent": "2",
+      "owner": "PM",
+      "description": "Transmission readiness"
+    },
+    {
+      "id": "2.2.1",
+      "name": "Audit transmission at 100 sites",
+      "type": "task",
+      "parent": "2.2",
+      "description": "Audit transmission at 100 sites (DEMO)",
+      "deliverable": "Transmission gap list",
+      "acceptance_criteria": "Every site classed ready or not ready",
+      "owner": "TXI",
+      "duration": 6,
+      "predecessors": [
+        {
+          "id": "2.1.1",
+          "type": "SS",
+          "lag": 2
+        }
+      ],
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 40000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "TXI",
+          "allocation": 200,
+          "planned_hours": 96,
+          "actual_hours": 101
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 40000
+      },
+      "actual_start": "2026-11-10",
+      "actual_finish": "2026-11-17",
+      "actual_cost": 42000
+    },
+    {
+      "id": "2.2.2",
+      "name": "Upgrade backhaul at non-ready sites",
+      "type": "task",
+      "parent": "2.2",
+      "description": "Upgrade backhaul at non-ready sites (DEMO)",
+      "deliverable": "Backhaul ready certificates",
+      "acceptance_criteria": "Link capacity and loss tests pass",
+      "owner": "TXI",
+      "duration": 18,
+      "predecessors": [
+        {
+          "id": "2.2.1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Critical",
+      "status": "Blocked",
+      "progress": 55,
+      "budget": 420000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "TXI",
+          "allocation": 250,
+          "planned_hours": 360,
+          "actual_hours": 222
+        },
+        {
+          "resource": "VEN",
+          "allocation": 100,
+          "planned_hours": 144,
+          "actual_hours": 89
+        }
+      ],
+      "cost_breakdown": {
+        "equipment": 420000
+      },
+      "actual_start": "2026-11-18",
+      "actual_cost": 258720,
+      "blocker": "DEMO: 15 sites lack fibre or microwave readiness (ISS-001)."
+    },
+    {
+      "id": "2.3",
+      "name": "M2 Design frozen",
+      "type": "milestone",
+      "parent": "2",
+      "description": "M2 Design frozen (DEMO)",
+      "deliverable": "M2 Design frozen",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "2.1.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "2.1.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 0,
+      "origin": "demo",
+      "assignments": [],
+      "actual_finish": "2026-11-20"
+    },
+    {
+      "id": "3",
+      "name": "Procurement and Logistics",
+      "type": "summary",
+      "owner": "PM",
+      "description": "Procurement and Logistics",
+      "status": "In Progress"
+    },
+    {
+      "id": "3.1",
+      "name": "Raise and approve equipment purchase order",
+      "type": "task",
+      "parent": "3",
+      "description": "Raise and approve equipment purchase order (DEMO)",
+      "deliverable": "Purchase order",
+      "acceptance_criteria": "PO acknowledged by vendor",
+      "owner": "PM",
+      "duration": 3,
+      "predecessors": [
+        {
+          "id": "1.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 10000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "PM",
+          "allocation": 30,
+          "planned_hours": 7,
+          "actual_hours": 7
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 10000
+      },
+      "actual_start": "2026-11-06",
+      "actual_finish": "2026-11-10",
+      "actual_cost": 10500
+    },
+    {
+      "id": "3.2",
+      "name": "Wave 1 manufacture, delivery and staging (60 LTE kits)",
+      "type": "task",
+      "parent": "3",
+      "description": "Wave 1 manufacture, delivery and staging (60 LTE kits) (DEMO)",
+      "deliverable": "Wave 1 equipment on hand",
+      "acceptance_criteria": "Delivery notes reconciled to PO",
+      "owner": "VEN",
+      "duration": 13,
+      "predecessors": [
+        {
+          "id": "3.1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Critical",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 900000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "VEN",
+          "allocation": 200,
+          "planned_hours": 208,
+          "actual_hours": 212
+        }
+      ],
+      "cost_breakdown": {
+        "material": 900000
+      },
+      "actual_start": "2026-11-11",
+      "actual_finish": "2026-12-01",
+      "actual_cost": 918000
+    },
+    {
+      "id": "3.3",
+      "name": "Wave 2 manufacture and delivery (40 NR kits)",
+      "type": "task",
+      "parent": "3",
+      "description": "Wave 2 manufacture and delivery (40 NR kits) (DEMO)",
+      "deliverable": "Wave 2 equipment on hand",
+      "acceptance_criteria": "Delivery notes reconciled to PO",
+      "owner": "VEN",
+      "duration": 8,
+      "predecessors": [
+        {
+          "id": "3.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Critical",
+      "status": "In Progress",
+      "progress": 40,
+      "budget": 1100000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "VEN",
+          "allocation": 200,
+          "planned_hours": 128,
+          "actual_hours": 51
+        }
+      ],
+      "cost_breakdown": {
+        "vendor": 1100000
+      },
+      "actual_start": "2026-12-02",
+      "actual_cost": 440000
+    },
+    {
+      "id": "3.4",
+      "name": "M3 All equipment delivered",
+      "type": "milestone",
+      "parent": "3",
+      "description": "M3 All equipment delivered (DEMO)",
+      "deliverable": "M3 All equipment delivered",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "3.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 0,
+      "origin": "demo",
+      "assignments": []
+    },
+    {
+      "id": "4",
+      "name": "Network Preparation",
+      "type": "summary",
+      "owner": "PM",
+      "description": "Network Preparation",
+      "status": "In Progress"
+    },
+    {
+      "id": "4.1",
+      "name": "Prepare core network capacity",
+      "type": "task",
+      "parent": "4",
+      "description": "Prepare core network capacity (DEMO)",
+      "deliverable": "Core capacity configuration",
+      "acceptance_criteria": "Load test passes",
+      "owner": "CORE",
+      "duration": 8,
+      "predecessors": [
+        {
+          "id": "2.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 140000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "CORE",
+          "allocation": 200,
+          "planned_hours": 128,
+          "actual_hours": 134
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 140000
+      },
+      "actual_start": "2026-11-23",
+      "actual_finish": "2026-12-02",
+      "actual_cost": 147000
+    },
+    {
+      "id": "4.2",
+      "name": "Configure IP and transport",
+      "type": "task",
+      "parent": "4",
+      "description": "Configure IP and transport (DEMO)",
+      "deliverable": "IP configuration set",
+      "acceptance_criteria": "Peer review complete",
+      "owner": "TXI",
+      "duration": 6,
+      "predecessors": [
+        {
+          "id": "2.2.1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Completed",
+      "progress": 100,
+      "budget": 60000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "TXI",
+          "allocation": 150,
+          "planned_hours": 72,
+          "actual_hours": 76
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 60000
+      },
+      "actual_start": "2026-11-18",
+      "actual_finish": "2026-11-25",
+      "actual_cost": 63000
+    },
+    {
+      "id": "4.3",
+      "name": "Onboard sites to NOC monitoring",
+      "type": "task",
+      "parent": "4",
+      "description": "Onboard sites to NOC monitoring (DEMO)",
+      "deliverable": "Monitoring templates",
+      "acceptance_criteria": "Test alarm received",
+      "owner": "NOC",
+      "duration": 4,
+      "predecessors": [
+        {
+          "id": "4.1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "In Progress",
+      "progress": 25,
+      "budget": 25000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "NOC",
+          "allocation": 150,
+          "planned_hours": 48,
+          "actual_hours": 13
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 25000
+      },
+      "actual_start": "2026-12-03",
+      "actual_cost": 6875
+    },
+    {
+      "id": "4.4",
+      "name": "M4 Network ready",
+      "type": "milestone",
+      "parent": "4",
+      "description": "M4 Network ready (DEMO)",
+      "deliverable": "M4 Network ready",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "4.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "4.2",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "4.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 0,
+      "origin": "demo",
+      "assignments": []
+    },
+    {
+      "id": "5",
+      "name": "Site Implementation",
+      "type": "summary",
+      "owner": "PM",
+      "description": "Site Implementation",
+      "status": "In Progress"
+    },
+    {
+      "id": "5.1",
+      "name": "Install hardware at 60 LTE sites",
+      "type": "task",
+      "parent": "5",
+      "description": "Install hardware at 60 LTE sites (DEMO)",
+      "deliverable": "Installed LTE hardware",
+      "acceptance_criteria": "Installation checklist and photos pass QA",
+      "owner": "FOPS",
+      "duration": 16,
+      "predecessors": [
+        {
+          "id": "3.2",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "2.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Critical",
+      "status": "In Progress",
+      "progress": 18,
+      "budget": 480000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "FOPS",
+          "allocation": 800,
+          "planned_hours": 1024,
+          "actual_hours": 212
+        },
+        {
+          "resource": "QA",
+          "allocation": 50,
+          "planned_hours": 64,
+          "actual_hours": 13
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 480000
+      },
+      "actual_start": "2026-12-02",
+      "actual_cost": 99360
+    },
+    {
+      "id": "5.2",
+      "name": "Install hardware at 40 NR sites",
+      "type": "task",
+      "parent": "5",
+      "description": "Install hardware at 40 NR sites (DEMO)",
+      "deliverable": "Installed NR hardware",
+      "acceptance_criteria": "Installation checklist and photos pass QA",
+      "owner": "FOPS",
+      "duration": 12,
+      "predecessors": [
+        {
+          "id": "3.4",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "5.1",
+          "type": "SS",
+          "lag": 5
+        }
+      ],
+      "priority": "Critical",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 400000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "FOPS",
+          "allocation": 600,
+          "planned_hours": 576,
+          "actual_hours": 0
+        },
+        {
+          "resource": "QA",
+          "allocation": 50,
+          "planned_hours": 48,
+          "actual_hours": 0
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 400000
+      }
+    },
+    {
+      "id": "5.3",
+      "name": "M5 Installation complete",
+      "type": "milestone",
+      "parent": "5",
+      "description": "M5 Installation complete (DEMO)",
+      "deliverable": "M5 Installation complete",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "5.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "5.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 0,
+      "origin": "demo",
+      "assignments": []
+    },
+    {
+      "id": "6",
+      "name": "Integration and Configuration",
+      "type": "summary",
+      "owner": "PM",
+      "description": "Integration and Configuration",
+      "status": "In Progress"
+    },
+    {
+      "id": "6.1",
+      "name": "Integrate and configure 60 LTE sites",
+      "type": "task",
+      "parent": "6",
+      "description": "Integrate and configure 60 LTE sites (DEMO)",
+      "deliverable": "Integrated LTE sites",
+      "acceptance_criteria": "Sites on air without critical alarms",
+      "owner": "RAN",
+      "duration": 12,
+      "predecessors": [
+        {
+          "id": "5.1",
+          "type": "SS",
+          "lag": 5
+        },
+        {
+          "id": "5.1",
+          "type": "FF",
+          "lag": 2
+        },
+        {
+          "id": "4.4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 150000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "RAN",
+          "allocation": 400,
+          "planned_hours": 384,
+          "actual_hours": 0
+        },
+        {
+          "resource": "NOC",
+          "allocation": 50,
+          "planned_hours": 48,
+          "actual_hours": 0
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 150000
+      }
+    },
+    {
+      "id": "6.2",
+      "name": "Integrate and configure 40 NR sites",
+      "type": "task",
+      "parent": "6",
+      "description": "Integrate and configure 40 NR sites (DEMO)",
+      "deliverable": "Integrated NR sites",
+      "acceptance_criteria": "Sites on air without critical alarms",
+      "owner": "RAN",
+      "duration": 10,
+      "predecessors": [
+        {
+          "id": "5.2",
+          "type": "SS",
+          "lag": 4
+        },
+        {
+          "id": "5.2",
+          "type": "FF",
+          "lag": 2
+        },
+        {
+          "id": "4.4",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "2.2.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Critical",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 160000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "RAN",
+          "allocation": 400,
+          "planned_hours": 320,
+          "actual_hours": 0
+        },
+        {
+          "resource": "CORE",
+          "allocation": 100,
+          "planned_hours": 80,
+          "actual_hours": 0
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 160000
+      }
+    },
+    {
+      "id": "6.3",
+      "name": "Commission all sites",
+      "type": "task",
+      "parent": "6",
+      "description": "Commission all sites (DEMO)",
+      "deliverable": "Commissioning records",
+      "acceptance_criteria": "100 records signed",
+      "owner": "RAN",
+      "duration": 5,
+      "predecessors": [
+        {
+          "id": "6.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "6.2",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "5.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 60000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "RAN",
+          "allocation": 300,
+          "planned_hours": 120,
+          "actual_hours": 0
+        },
+        {
+          "resource": "FOPS",
+          "allocation": 200,
+          "planned_hours": 80,
+          "actual_hours": 0
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 60000
+      }
+    },
+    {
+      "id": "6.4",
+      "name": "M6 Integration complete",
+      "type": "milestone",
+      "parent": "6",
+      "description": "M6 Integration complete (DEMO)",
+      "deliverable": "M6 Integration complete",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "6.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 0,
+      "origin": "demo",
+      "assignments": []
+    },
+    {
+      "id": "7",
+      "name": "Testing and Optimization",
+      "type": "summary",
+      "owner": "PM",
+      "description": "Testing and Optimization",
+      "status": "In Progress"
+    },
+    {
+      "id": "7.1",
+      "name": "Run site acceptance tests",
+      "type": "task",
+      "parent": "7",
+      "description": "Run site acceptance tests (DEMO)",
+      "deliverable": "Test results",
+      "acceptance_criteria": "All mandatory test cases pass",
+      "owner": "QA",
+      "duration": 4,
+      "predecessors": [
+        {
+          "id": "6.4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 60000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "QA",
+          "allocation": 300,
+          "planned_hours": 96,
+          "actual_hours": 0
+        },
+        {
+          "resource": "FOPS",
+          "allocation": 200,
+          "planned_hours": 64,
+          "actual_hours": 0
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 60000
+      }
+    },
+    {
+      "id": "7.2",
+      "name": "Optimise network KPIs",
+      "type": "task",
+      "parent": "7",
+      "description": "Optimise network KPIs (DEMO)",
+      "deliverable": "KPI optimization report",
+      "acceptance_criteria": "KPIs at or above agreed thresholds",
+      "owner": "RFP",
+      "duration": 5,
+      "predecessors": [
+        {
+          "id": "6.4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 80000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "RFP",
+          "allocation": 300,
+          "planned_hours": 120,
+          "actual_hours": 0
+        },
+        {
+          "resource": "RAN",
+          "allocation": 200,
+          "planned_hours": 80,
+          "actual_hours": 0
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 80000
+      }
+    },
+    {
+      "id": "7.3",
+      "name": "M7 Testing and optimization complete",
+      "type": "milestone",
+      "parent": "7",
+      "description": "M7 Testing and optimization complete (DEMO)",
+      "deliverable": "M7 Testing and optimization complete",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "7.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "7.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 0,
+      "origin": "demo",
+      "assignments": []
+    },
+    {
+      "id": "8",
+      "name": "Acceptance and Handover",
+      "type": "summary",
+      "owner": "PM",
+      "description": "Acceptance and Handover",
+      "status": "In Progress"
+    },
+    {
+      "id": "8.1",
+      "name": "Customer acceptance review",
+      "type": "task",
+      "parent": "8",
+      "description": "Customer acceptance review (DEMO)",
+      "deliverable": "Acceptance certificate",
+      "acceptance_criteria": "Certificate signed",
+      "owner": "QA",
+      "duration": 3,
+      "predecessors": [
+        {
+          "id": "7.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 25000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "QA",
+          "allocation": 200,
+          "planned_hours": 48,
+          "actual_hours": 0
+        },
+        {
+          "resource": "PM",
+          "allocation": 50,
+          "planned_hours": 12,
+          "actual_hours": 0
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 25000
+      }
+    },
+    {
+      "id": "8.2",
+      "name": "Hand over to NOC Operations",
+      "type": "task",
+      "parent": "8",
+      "description": "Hand over to NOC Operations (DEMO)",
+      "deliverable": "Handover pack",
+      "acceptance_criteria": "NOC sign-off recorded",
+      "owner": "NOC",
+      "duration": 2,
+      "predecessors": [
+        {
+          "id": "8.1",
+          "type": "SS",
+          "lag": 1
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 20000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "NOC",
+          "allocation": 200,
+          "planned_hours": 32,
+          "actual_hours": 0
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 20000
+      }
+    },
+    {
+      "id": "8.3",
+      "name": "M8 Acceptance and handover",
+      "type": "milestone",
+      "parent": "8",
+      "description": "M8 Acceptance and handover (DEMO)",
+      "deliverable": "M8 Acceptance and handover",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "8.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "8.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 0,
+      "origin": "demo",
+      "assignments": []
+    },
+    {
+      "id": "9",
+      "name": "Project Closure",
+      "type": "summary",
+      "owner": "PM",
+      "description": "Project Closure",
+      "status": "In Progress"
+    },
+    {
+      "id": "9.1",
+      "name": "Closure report and lessons learned",
+      "type": "task",
+      "parent": "9",
+      "description": "Closure report and lessons learned (DEMO)",
+      "deliverable": "Closure report",
+      "acceptance_criteria": "Sponsor accepts closure",
+      "owner": "PM",
+      "duration": 2,
+      "predecessors": [
+        {
+          "id": "8.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 10000,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "PM",
+          "allocation": 60,
+          "planned_hours": 10,
+          "actual_hours": 0
+        }
+      ],
+      "cost_breakdown": {
+        "labor": 10000
+      }
+    },
+    {
+      "id": "9.2",
+      "name": "M9 Project closed",
+      "type": "milestone",
+      "parent": "9",
+      "description": "M9 Project closed (DEMO)",
+      "deliverable": "M9 Project closed",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "9.1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "budget": 0,
+      "origin": "demo",
+      "assignments": []
+    }
+  ],
+  "milestone_sequence": [
+    "1.2",
+    "2.3",
+    "3.4",
+    "5.3",
+    "6.4",
+    "7.3",
+    "8.3",
+    "9.2"
+  ],
+  "budget": {
+    "total": 4709000.0,
+    "contingency": 349000.0,
+    "initial": 4709000.0
+  },
+  "risks": [
+    {
+      "id": "RSK-001",
+      "description": "Vendor wave 2 delivery slips",
+      "probability": 4,
+      "impact": 5,
+      "category": "Procurement",
+      "owner": "PM",
+      "mitigation": "Weekly vendor commitment review",
+      "contingency": "Re-sequence installation by available kits",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-002",
+      "description": "Transmission not ready at some sites",
+      "probability": 5,
+      "impact": 4,
+      "category": "Technical",
+      "owner": "TXI",
+      "mitigation": "Daily site readiness tracker",
+      "contingency": "Temporary microwave links",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-003",
+      "description": "Integration failures from parameter mismatch",
+      "probability": 3,
+      "impact": 4,
+      "category": "Technical",
+      "owner": "RAN",
+      "mitigation": "Pre-check scripts before cutover",
+      "contingency": "Rollback and second window",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-004",
+      "description": "Field crew shortage in peak installation",
+      "probability": 3,
+      "impact": 4,
+      "category": "Resource",
+      "owner": "FOPS",
+      "mitigation": "Confirm subcontractor crews early",
+      "contingency": "Extend working windows",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-005",
+      "description": "Holiday period limits maintenance windows",
+      "probability": 4,
+      "impact": 3,
+      "category": "Schedule",
+      "owner": "PM",
+      "mitigation": "Agree windows in advance",
+      "contingency": "Move cutovers before 25 December",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-006",
+      "description": "Site access permits delayed",
+      "probability": 3,
+      "impact": 3,
+      "category": "External",
+      "owner": "FOPS",
+      "mitigation": "Submit permits two weeks ahead",
+      "contingency": "Swap in permitted sites",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-007",
+      "description": "Weather disrupts tower work",
+      "probability": 3,
+      "impact": 3,
+      "category": "External",
+      "owner": "FOPS",
+      "mitigation": "Forecast-based daily planning",
+      "contingency": "Float crews to other clusters",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-008",
+      "description": "KPI targets missed after integration",
+      "probability": 2,
+      "impact": 4,
+      "category": "Quality",
+      "owner": "RFP",
+      "mitigation": "Cluster drive tests per wave",
+      "contingency": "Extra optimization cycle",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-009",
+      "description": "Cost overrun from repeat site visits",
+      "probability": 4,
+      "impact": 3,
+      "category": "Cost",
+      "owner": "PM",
+      "mitigation": "Right-first-time checklist",
+      "contingency": "Request contingency release",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-010",
+      "description": "NOC not trained for 5G NR alarms",
+      "probability": 2,
+      "impact": 3,
+      "category": "Operations",
+      "owner": "NOC",
+      "mitigation": "Training before handover",
+      "contingency": "Vendor hypercare",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-011",
+      "description": "Core capacity insufficient at full load",
+      "probability": 1,
+      "impact": 5,
+      "category": "Technical",
+      "owner": "CORE",
+      "mitigation": "Load test per wave",
+      "contingency": "Add capacity licences",
+      "status": "Open"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "ASM-001",
+      "description": "DEMO: site access is granted for surveyed sites",
+      "owner": "FOPS",
+      "due_date": "2026-12-11",
+      "status": "Open"
+    },
+    {
+      "id": "ASM-002",
+      "description": "DEMO: maintenance windows are available four nights a week",
+      "owner": "NOC",
+      "due_date": "2026-11-27",
+      "status": "Open"
+    },
+    {
+      "id": "ASM-003",
+      "description": "DEMO: no spectrum or licence change is needed",
+      "owner": "RFP",
+      "due_date": "2026-11-13",
+      "status": "Validated"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-001",
+      "description": "DEMO: 15 sites lack transmission readiness",
+      "severity": "Critical",
+      "impact": "Blocks NR integration",
+      "owner": "TXI",
+      "due_date": "2026-12-02",
+      "resolution_plan": "Fibre escalation and temporary microwave",
+      "status": "Open"
+    },
+    {
+      "id": "ISS-002",
+      "description": "DEMO: wave 1 kits arrived late",
+      "severity": "High",
+      "impact": "LTE installation started late",
+      "owner": "VEN",
+      "due_date": "2026-12-01",
+      "resolution_plan": "Add installation crews",
+      "status": "Resolved"
+    },
+    {
+      "id": "ISS-003",
+      "description": "DEMO: access permit pending for 4 sites",
+      "severity": "Medium",
+      "impact": "Local installation delay",
+      "owner": "FOPS",
+      "due_date": "2026-12-10",
+      "resolution_plan": "Landlord follow-up",
+      "status": "Open"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "DEP-001",
+      "description": "DEMO: fibre provider completes last-mile links",
+      "scope": "External",
+      "owner": "TXI",
+      "required_date": "2026-12-11",
+      "impact": "NR integration start",
+      "status": "At Risk"
+    },
+    {
+      "id": "DEP-002",
+      "description": "DEMO: vendor delivers wave 2 kits",
+      "scope": "External",
+      "owner": "VEN",
+      "required_date": "2026-12-09",
+      "impact": "NR installation",
+      "status": "Open"
+    },
+    {
+      "id": "DEP-003",
+      "description": "DEMO: change windows approved by NOC",
+      "scope": "Internal",
+      "owner": "NOC",
+      "required_date": "2026-12-07",
+      "impact": "All integrations",
+      "status": "Open"
+    }
+  ],
+  "change_requests": [
+    {
+      "id": "CR-001",
+      "requestor": "DEMO RF Planning",
+      "description": "Swap 3 sites for higher-traffic sites",
+      "justification": "Traffic data",
+      "scope_impact": "Same count, 3 different sites",
+      "schedule_impact": "None expected",
+      "budget_impact": "None expected",
+      "resource_impact": "3 extra surveys",
+      "risk_impact": "Permit risk",
+      "requested_date": "2026-11-10",
+      "status": "Approved",
+      "approved_by": "DEMO Steering Committee",
+      "approved_on": "2026-11-16",
+      "approval_owner": "Steering Committee",
+      "implementation_status": "In Progress"
+    },
+    {
+      "id": "CR-002",
+      "requestor": "DEMO NOC Operations",
+      "description": "Add 10 sites to monitoring dashboards",
+      "justification": "Operational visibility",
+      "scope_impact": "Added work",
+      "schedule_impact": "+3 working days (estimate)",
+      "budget_impact": "+USD 18,000 (estimate)",
+      "resource_impact": "NOC",
+      "risk_impact": "Low",
+      "requested_date": "2026-12-01",
+      "status": "Under Review",
+      "approval_owner": "Steering Committee",
+      "implementation_status": "Not Started"
+    }
+  ],
+  "facts": [
+    {
+      "field": "start_date",
+      "value": "2026-11-02",
+      "origin": "demo",
+      "confidence": "High",
+      "source": {
+        "document": "DEMO_Scope_Statement.docx",
+        "locator": "section 1"
+      }
+    },
+    {
+      "field": "end_date",
+      "value": "2027-01-22",
+      "origin": "demo",
+      "confidence": "High",
+      "source": {
+        "document": "DEMO_Scope_Statement.docx",
+        "locator": "section 1"
+      }
+    },
+    {
+      "field": "scope",
+      "value": "100 sites",
+      "origin": "demo",
+      "confidence": "High",
+      "source": {
+        "document": "DEMO_Scope_Statement.docx",
+        "locator": "section 2"
+      }
+    }
+  ],
+  "vendors": [
+    {
+      "id": "VND-001",
+      "name": "DEMO Equipment Vendor",
+      "contract_id": "DEMO-CT-01",
+      "contract_value": 2000000,
+      "purchase_order": "DEMO-PO-0001",
+      "scope_of_supply": "Radio and baseband kits",
+      "responsibilities": "Manufacture, delivery, hardware warranty",
+      "sla": "Delivery on PO date; DOA replacement in 5 days",
+      "performance": "Wave 1 two working days late",
+      "payment_milestones": [
+        "40% on PO",
+        "40% on delivery",
+        "20% on acceptance"
+      ],
+      "risks": [
+        "RSK-001"
+      ],
+      "deliveries": [
+        {
+          "item": "Wave 1 LTE kits",
+          "due": "2026-11-27",
+          "actual": "2026-12-01"
+        },
+        {
+          "item": "Wave 2 NR kits",
+          "due": "2026-12-09",
+          "forecast": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "quality_checks": [
+    {
+      "id": "QC-001",
+      "deliverable": "LTE installation",
+      "requirement": "Installation standard",
+      "test_plan": "Checklist plus photos",
+      "check": "First 12 sites inspected",
+      "result": "11 pass, 1 non-conformance",
+      "defects": 1,
+      "non_conformance": "Earthing",
+      "corrective_action": "Rework earthing",
+      "verification": "Pending",
+      "signoff": "Not signed"
+    },
+    {
+      "id": "QC-002",
+      "deliverable": "RF design pack",
+      "requirement": "Design approval",
+      "test_plan": "Peer review",
+      "check": "Design review",
+      "result": "Pass",
+      "defects": 0,
+      "signoff": "DEMO RAN Lead"
+    }
+  ],
+  "audit_events": [
+    {
+      "id": "AUD-0001",
+      "at": "2026-11-04T00:00:00+00:00",
+      "by": "DEMO Sponsor",
+      "action": "baseline",
+      "detail": "Baseline v1 approved"
+    }
+  ],
+  "baseline": {
+    "version": 1,
+    "approved_by": "DEMO Sponsor",
+    "approved_on": "2026-11-04",
+    "change_request": null,
+    "tasks": {
+      "1.1.1": {
+        "start": "2026-11-02",
+        "finish": "2026-11-04",
+        "budget": 15000
+      },
+      "1.1.2": {
+        "start": "2026-11-05",
+        "finish": "2026-11-05",
+        "budget": 5000
+      },
+      "1.2": {
+        "start": "2026-11-05",
+        "finish": "2026-11-05",
+        "budget": 0
+      },
+      "2.1.1": {
+        "start": "2026-11-06",
+        "finish": "2026-11-19",
+        "budget": 110000
+      },
+      "2.1.2": {
+        "start": "2026-11-11",
+        "finish": "2026-11-20",
+        "budget": 90000
+      },
+      "2.2.1": {
+        "start": "2026-11-10",
+        "finish": "2026-11-17",
+        "budget": 40000
+      },
+      "2.2.2": {
+        "start": "2026-11-18",
+        "finish": "2026-12-11",
+        "budget": 420000
+      },
+      "2.3": {
+        "start": "2026-11-20",
+        "finish": "2026-11-20",
+        "budget": 0
+      },
+      "3.1": {
+        "start": "2026-11-06",
+        "finish": "2026-11-10",
+        "budget": 10000
+      },
+      "3.2": {
+        "start": "2026-11-11",
+        "finish": "2026-11-27",
+        "budget": 900000
+      },
+      "3.3": {
+        "start": "2026-11-30",
+        "finish": "2026-12-09",
+        "budget": 1100000
+      },
+      "3.4": {
+        "start": "2026-12-09",
+        "finish": "2026-12-09",
+        "budget": 0
+      },
+      "4.1": {
+        "start": "2026-11-23",
+        "finish": "2026-12-02",
+        "budget": 140000
+      },
+      "4.2": {
+        "start": "2026-11-18",
+        "finish": "2026-11-25",
+        "budget": 60000
+      },
+      "4.3": {
+        "start": "2026-12-03",
+        "finish": "2026-12-08",
+        "budget": 25000
+      },
+      "4.4": {
+        "start": "2026-12-08",
+        "finish": "2026-12-08",
+        "budget": 0
+      },
+      "5.1": {
+        "start": "2026-11-30",
+        "finish": "2026-12-21",
+        "budget": 480000
+      },
+      "5.2": {
+        "start": "2026-12-10",
+        "finish": "2026-12-28",
+        "budget": 400000
+      },
+      "5.3": {
+        "start": "2026-12-28",
+        "finish": "2026-12-28",
+        "budget": 0
+      },
+      "6.1": {
+        "start": "2026-12-09",
+        "finish": "2026-12-24",
+        "budget": 150000
+      },
+      "6.2": {
+        "start": "2026-12-16",
+        "finish": "2026-12-30",
+        "budget": 160000
+      },
+      "6.3": {
+        "start": "2026-12-31",
+        "finish": "2027-01-07",
+        "budget": 60000
+      },
+      "6.4": {
+        "start": "2027-01-07",
+        "finish": "2027-01-07",
+        "budget": 0
+      },
+      "7.1": {
+        "start": "2027-01-08",
+        "finish": "2027-01-13",
+        "budget": 60000
+      },
+      "7.2": {
+        "start": "2027-01-08",
+        "finish": "2027-01-14",
+        "budget": 80000
+      },
+      "7.3": {
+        "start": "2027-01-14",
+        "finish": "2027-01-14",
+        "budget": 0
+      },
+      "8.1": {
+        "start": "2027-01-15",
+        "finish": "2027-01-19",
+        "budget": 25000
+      },
+      "8.2": {
+        "start": "2027-01-18",
+        "finish": "2027-01-19",
+        "budget": 20000
+      },
+      "8.3": {
+        "start": "2027-01-19",
+        "finish": "2027-01-19",
+        "budget": 0
+      },
+      "9.1": {
+        "start": "2027-01-20",
+        "finish": "2027-01-21",
+        "budget": 10000
+      },
+      "9.2": {
+        "start": "2027-01-21",
+        "finish": "2027-01-21",
+        "budget": 0
+      }
+    },
+    "digest": "b77e15896ce2f0ba"
+  },
+  "stakeholders": [
+    {
+      "name": "DEMO Sponsor",
+      "role": "Network Director",
+      "interest": "Outcome and budget"
+    },
+    {
+      "name": "DEMO Project Manager",
+      "role": "Project Manager",
+      "interest": "Delivery"
+    },
+    {
+      "name": "NOC Operations",
+      "role": "Receiving team",
+      "interest": "Operable handover"
+    }
+  ],
+  "communications": [
+    {
+      "audience": "Steering Committee",
+      "purpose": "Decisions and escalations",
+      "channel": "Meeting",
+      "frequency": "Bi-weekly",
+      "owner": "PM",
+      "escalation": "DEMO Sponsor"
+    },
+    {
+      "audience": "All teams",
+      "purpose": "Plan and blockers",
+      "channel": "Stand-up",
+      "frequency": "Daily",
+      "owner": "PM",
+      "escalation": "Team leads"
+    },
+    {
+      "audience": "Sponsor",
+      "purpose": "Status",
+      "channel": "Weekly report",
+      "frequency": "Friday",
+      "owner": "PM",
+      "escalation": "DEMO Sponsor"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "MTG-001",
+      "date": "2026-12-03",
+      "title": "DEMO transmission readiness review",
+      "decisions": [
+        "Escalate fibre provider"
+      ]
+    }
+  ],
+  "action_items": [
+    {
+      "id": "ACT-001",
+      "meeting": "MTG-001",
+      "description": "Send escalation to fibre provider",
+      "owner": "TXI",
+      "due_date": "2026-12-07",
+      "status": "Open"
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "DLV-001",
+      "name": "Approved charter",
+      "task": "1.1.1"
+    },
+    {
+      "id": "DLV-002",
+      "name": "Kickoff minutes",
+      "task": "1.1.2"
+    },
+    {
+      "id": "DLV-003",
+      "name": "Survey reports",
+      "task": "2.1.1"
+    },
+    {
+      "id": "DLV-004",
+      "name": "RF design pack",
+      "task": "2.1.2"
+    },
+    {
+      "id": "DLV-005",
+      "name": "Transmission gap list",
+      "task": "2.2.1"
+    },
+    {
+      "id": "DLV-006",
+      "name": "Backhaul ready certificates",
+      "task": "2.2.2"
+    },
+    {
+      "id": "DLV-007",
+      "name": "Purchase order",
+      "task": "3.1"
+    },
+    {
+      "id": "DLV-008",
+      "name": "Wave 1 equipment on hand",
+      "task": "3.2"
+    },
+    {
+      "id": "DLV-009",
+      "name": "Wave 2 equipment on hand",
+      "task": "3.3"
+    },
+    {
+      "id": "DLV-010",
+      "name": "Core capacity configuration",
+      "task": "4.1"
+    },
+    {
+      "id": "DLV-011",
+      "name": "IP configuration set",
+      "task": "4.2"
+    },
+    {
+      "id": "DLV-012",
+      "name": "Monitoring templates",
+      "task": "4.3"
+    },
+    {
+      "id": "DLV-013",
+      "name": "Installed LTE hardware",
+      "task": "5.1"
+    },
+    {
+      "id": "DLV-014",
+      "name": "Installed NR hardware",
+      "task": "5.2"
+    },
+    {
+      "id": "DLV-015",
+      "name": "Integrated LTE sites",
+      "task": "6.1"
+    },
+    {
+      "id": "DLV-016",
+      "name": "Integrated NR sites",
+      "task": "6.2"
+    },
+    {
+      "id": "DLV-017",
+      "name": "Commissioning records",
+      "task": "6.3"
+    },
+    {
+      "id": "DLV-018",
+      "name": "Test results",
+      "task": "7.1"
+    },
+    {
+      "id": "DLV-019",
+      "name": "KPI optimization report",
+      "task": "7.2"
+    },
+    {
+      "id": "DLV-020",
+      "name": "Acceptance certificate",
+      "task": "8.1"
+    },
+    {
+      "id": "DLV-021",
+      "name": "Handover pack",
+      "task": "8.2"
+    },
+    {
+      "id": "DLV-022",
+      "name": "Closure report",
+      "task": "9.1"
+    }
+  ],
+  "documents": [
+    {
+      "id": "DOC-001",
+      "name": "DEMO_Scope_Statement.docx",
+      "type": "Specification",
+      "version": "1.0",
+      "phase": "Initiation"
+    }
+  ],
+  "lessons": [
+    {
+      "area": "Procurement",
+      "observation": "DEMO: wave 1 slipped without early warning",
+      "recommendation": "Ask for weekly factory status",
+      "by": "DEMO Project Manager"
+    }
+  ],
+  "raci": {
+    "1.1.1": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "1.1.2": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "1.2": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "2.1.1": {
+      "FOPS": "R",
+      "PM": "A",
+      "RFP": "C",
+      "QA": "I"
+    },
+    "2.1.2": {
+      "RFP": "R",
+      "PM": "A",
+      "RAN": "C",
+      "QA": "I"
+    },
+    "2.2.1": {
+      "TXI": "R",
+      "PM": "A",
+      "QA": "I"
+    },
+    "2.2.2": {
+      "TXI": "R",
+      "PM": "A",
+      "VEN": "C",
+      "QA": "I"
+    },
+    "2.3": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "3.1": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "3.2": {
+      "VEN": "R",
+      "PM": "A",
+      "QA": "I"
+    },
+    "3.3": {
+      "VEN": "R",
+      "PM": "A",
+      "QA": "I"
+    },
+    "3.4": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "4.1": {
+      "CORE": "R",
+      "PM": "A",
+      "QA": "I"
+    },
+    "4.2": {
+      "TXI": "R",
+      "PM": "A",
+      "QA": "I"
+    },
+    "4.3": {
+      "NOC": "R",
+      "PM": "A",
+      "QA": "I"
+    },
+    "4.4": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "5.1": {
+      "FOPS": "R",
+      "PM": "A",
+      "QA": "C"
+    },
+    "5.2": {
+      "FOPS": "R",
+      "PM": "A",
+      "QA": "C"
+    },
+    "5.3": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "6.1": {
+      "RAN": "R",
+      "PM": "A",
+      "NOC": "C",
+      "QA": "I"
+    },
+    "6.2": {
+      "RAN": "R",
+      "PM": "A",
+      "CORE": "C",
+      "QA": "I"
+    },
+    "6.3": {
+      "RAN": "R",
+      "PM": "A",
+      "FOPS": "C",
+      "QA": "I"
+    },
+    "6.4": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "7.1": {
+      "QA": "R",
+      "PM": "A",
+      "FOPS": "C",
+      "NOC": "I"
+    },
+    "7.2": {
+      "RFP": "R",
+      "PM": "A",
+      "RAN": "C",
+      "QA": "I"
+    },
+    "7.3": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "8.1": {
+      "QA": "R",
+      "PM": "A",
+      "NOC": "I"
+    },
+    "8.2": {
+      "NOC": "R",
+      "PM": "A",
+      "QA": "I"
+    },
+    "8.3": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "9.1": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    },
+    "9.2": {
+      "PM": "RA",
+      "NOC": "I",
+      "RAN": "C"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "A",
+      "name": "Vendor delays equipment delivery by 14 days",
+      "changes": [
+        {
+          "task": "3.3",
+          "add_calendar_days": 14,
+          "add_cost": 35000
+        }
+      ],
+      "assumptions": [
+        "The delay applies to wave 2 (40 NR kits)",
+        "Standby field crew cost USD 35,000 is assumed",
+        "No re-sequencing is applied"
+      ],
+      "resource_impact": "NR installation crews idle until kits arrive.",
+      "risk_exposure": "RSK-001 becomes an issue; compressed testing before the holidays.",
+      "actions": [
+        "Request partial shipment by cluster",
+        "Move NR crews to LTE sites",
+        "Review contract delivery remedies"
+      ],
+      "escalation": "Steering Committee: end date at risk."
+    },
+    {
+      "id": "B",
+      "name": "Transmission readiness incomplete for 15 sites",
+      "changes": [
+        {
+          "task": "2.2.2",
+          "add_working_days": 8,
+          "add_cost": 30000
+        }
+      ],
+      "assumptions": [
+        "8 extra working days of backhaul work",
+        "USD 2,000 per site for temporary links",
+        "NR integration waits for all upgrades (conservative)"
+      ],
+      "resource_impact": "Transmission/IP extended; RAN integration waits.",
+      "risk_exposure": "RSK-002 realised (ISS-001).",
+      "actions": [
+        "Integrate ready sites first",
+        "Deploy temporary microwave",
+        "Escalate fibre provider with a dated recovery plan"
+      ],
+      "escalation": "Sponsor: external dependency DEP-001."
+    },
+    {
+      "id": "C",
+      "name": "Integration fails on 8 sites",
+      "changes": [
+        {
+          "task": "6.2",
+          "add_working_days": 5,
+          "add_cost": 36000
+        }
+      ],
+      "assumptions": [
+        "All 8 failures are NR sites",
+        "5 working days of rework",
+        "USD 4,500 per site revisit"
+      ],
+      "resource_impact": "RAN Engineering and Field Operations repeat visits.",
+      "risk_exposure": "RSK-003 realised; KPI optimization window shrinks.",
+      "actions": [
+        "Root-cause the first failures before further cutovers",
+        "Add configuration pre-checks",
+        "Accept ready sites in a first batch"
+      ],
+      "escalation": "Project Manager to Sponsor if milestone M6 moves."
+    },
+    {
+      "id": "D",
+      "name": "Expenditure exceeds planned spend by 12%",
+      "changes": [],
+      "assumptions": [
+        "12% is applied to Planned Value at the status date",
+        "The at-completion line applies 12% to BAC"
+      ],
+      "resource_impact": "No direct change to assignments.",
+      "risk_exposure": "Contingency (8%) cannot absorb a 12% overrun at completion.",
+      "actions": [
+        "Analyse variance by work package",
+        "Freeze discretionary spend",
+        "Prepare a change request for funding or scope"
+      ],
+      "escalation": "Steering Committee: overrun exceeds contingency.",
+      "actual_cost_over_planned_pct": 12
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-11-06",
+      "actual_pct": 0.8
+    },
+    {
+      "date": "2026-11-13",
+      "actual_pct": 8.2
+    },
+    {
+      "date": "2026-11-20",
+      "actual_pct": 20.1
+    },
+    {
+      "date": "2026-11-27",
+      "actual_pct": 31.0
+    },
+    {
+      "date": "2026-12-04",
+      "actual_pct": 48.9
+    }
+  ]
+}
